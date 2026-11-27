@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [Kalibrace přesnosti AI](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
 
-[![Kalibrace přesnosti AI](docs/nahled.gif)](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/kalibrace-presnosti-ai/">
+    <img src="docs/nahled.gif" alt="Kalibrace přesnosti AI">
+  </a>
+</p>
 
 [English](README.md)
 

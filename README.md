@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [Factual Accuracy Calibration](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
 
-[![Factual Accuracy Calibration](docs/nahled.gif)](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/kalibrace-presnosti-ai/">
+    <img src="docs/nahled.gif" alt="Factual Accuracy Calibration">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 
