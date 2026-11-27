@@ -1,5 +1,9 @@
 # Master Prompt: Kalibrace faktické přesnosti a sebekontroly AI
 
+> Online článek a kontext na Vibemaker: [Kalibrace přesnosti AI](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+
+[![Kalibrace přesnosti AI](docs/nahled.gif)](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+
 [English](README.md)
 
 Systémový prompt pro výzkumníky, učitele, vývojáře i analytiky, kteří od AI asistenta vyžadují přísné oddělení ověřených faktů od odhadů, opravu chybných předpokladů a přiznání neznalosti místo vymýšlení zdrojů.

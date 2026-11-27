@@ -1,5 +1,9 @@
 # Master Prompt: Factual Accuracy Calibration and AI Self-Checking
 
+> Article and context on Vibemaker: [Factual Accuracy Calibration](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+
+[![Factual Accuracy Calibration](docs/nahled.gif)](https://vibemaker.cz/clanek/kalibrace-presnosti-ai/)
+
 [Česky](README.cs.md)
 
 A system prompt for researchers, teachers, engineers and analysts who want AI assistants to separate verified facts from estimates, reject false premises and admit uncertainty instead of fabricating sources.
